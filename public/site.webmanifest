@@ -1,12 +1,12 @@
 {
-  "name": "TAVOOS — Ali Tavousi",
+  "name": "TAVOOS \u2014 Ali Tavousi",
   "short_name": "TAVOOS",
-  "description": "Ali Tavousi — turning ideas into real experiences. Technology, AI, software, and digital products.",
+  "description": "Ali Tavousi \u2014 turning ideas into real experiences. Technology, AI, software, and digital products.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#F5F1E8",
-  "theme_color": "#F5F1E8",
+  "background_color": "#111111",
+  "theme_color": "#111111",
   "icons": [
     {
       "src": "/icon-192.png",
